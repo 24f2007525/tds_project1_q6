@@ -1,0 +1,6 @@
+{
+  "prompt": "A sprawling, dramatic Romantic-era oil painting of a vast, tiered mountain range at dusk. No text, no labels, no artificial overlays. At the absolute base of the landscape, a massive, thundering white waterfall plunges into a deep, crystal-clear turquoise pool. In this glowing basin, a tiny group of travelers are bathing and relaxing by a small campfire. Above them, the mountain is treacherous: one climber falls off unnaturally giant, squared-off stone ledges; a second is trapped in a shallow rock bowl; a third sits calmly on a middle-altitude ledge overlooking the valley; a fourth follows a long, zig-zagging staircase path; a fifth climbs a dry ridge away from the valley. A deep, smooth, water-carved canyon funnels directly from the heights into the peaceful basin. Rich impasto textures, heavy brushstrokes, dramatic chiaroscuro lighting.",
+  "model": "Imagen 3 (via Google AI Studio)",
+  "concept": "Gradient Descent: - Conceptual Representation",
+  "metaphor": "A mountain landscape where gravity-fed paths represent optimization; a waterfall basin is the global minimum, while trapped travelers and jagged ledges depict local minima and learning rate instability."
+}
